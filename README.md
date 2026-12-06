@@ -4,7 +4,7 @@
 
 [discord](https://discord.gg/qyZHCDbvXW)
 
-current version: **2.2.0 Batch 1**
+current version: **2.2.0 Mini Upd**
 
 current mc versions supported: **1.21.11,** **26.2,** and **26.3**
 
@@ -47,6 +47,9 @@ adds random startup messages because minecraft logs weren't confusing enough
 - razor of smol
 - razor of hell
 - the end crystal's beam
+- the fallen blade
+- the forsaken edge
+- energizer of souls
 - /song
 - /song badapple
 - /song bliss
