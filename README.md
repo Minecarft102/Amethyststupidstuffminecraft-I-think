@@ -1,5 +1,7 @@
-# amethyst's stupid stuff
+# amethyst's stupid stuff (not mine - forked)
 <img width="339" height="24" alt="amethyst’s stupid stuff" src="https://github.com/user-attachments/assets/5456192d-a538-4230-8ce2-366434890472" />
+
+[original project (click me!)](https://github.com/AmethystOS04/Amethyststupidstuff26.3)
 
 
 [discord](https://discord.gg/qyZHCDbvXW)
